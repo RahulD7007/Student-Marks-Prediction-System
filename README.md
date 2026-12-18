@@ -38,10 +38,10 @@ Student_Marks_Prediction/
 
 The dataset contains two columns:
 
-| Column | Description |
-|---|---|
+| Column      | Description                       |
+| ----------- | --------------------------------- |
 | Study_Hours | Number of hours a student studies |
-| Exam_Marks | Marks obtained by the student |
+| Exam_Marks  | Marks obtained by the student     |
 
 The dataset contains 10 sample records.
 
@@ -87,11 +87,11 @@ The project includes the following visualizations:
 
 The model is evaluated using:
 
-| Metric | Description |
-|---|---|
-| MAE | Mean Absolute Error |
-| MSE | Mean Squared Error |
-| RMSE | Root Mean Squared Error |
+| Metric    | Description                  |
+| --------- | ---------------------------- |
+| MAE       | Mean Absolute Error          |
+| MSE       | Mean Squared Error           |
+| RMSE      | Root Mean Squared Error      |
 | R² Score | Coefficient of Determination |
 
 **Note:** Initial evaluation on the training dataset is for demonstration. A train-test split should be used to assess performance on unseen data.
@@ -118,9 +118,9 @@ Through this project, I learned:
 
 ## Author
 
-**Pranali Valve**
+Rahul Divekar
 
-Aspiring AI/ML Engineer | Python | SQL | Machine Learning | Data Analysis
+Aspiring AI/ML Engineer | Python | Machine Learning | GenAI
 
 ## Project Status
 
